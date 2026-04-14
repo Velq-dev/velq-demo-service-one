@@ -1,0 +1,18 @@
+# CODEOWNERS
+# Each line defines ownership for files matching the pattern.
+# The last matching pattern takes precedence.
+
+# Default owners for everything in the repo
+* @Velq-dev/platform-team
+
+# Application source code
+/src/ @Velq-dev/service-one-team
+
+# Infrastructure code requires platform team approval
+/infra/ @Velq-dev/platform-team
+
+# CI/CD workflows require platform team approval
+/.github/ @Velq-dev/platform-team
+
+# Dependency changes require a review
+/package.json @Velq-dev/service-one-team @Velq-dev/platform-team
